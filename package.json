@@ -1,0 +1,10 @@
+{
+  "name": "sponsor-rapid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local static prototype for the OASIS ACF Sponsor Application Section 2 Background flow.",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000"
+  }
+}
