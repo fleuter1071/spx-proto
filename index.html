@@ -6,7 +6,10 @@
     <title>OASIS ACF - Sponsor Application: Section 2 Background</title>
     <link rel="stylesheet" href="https://unpkg.com/@salesforce-ux/design-system/assets/styles/salesforce-lightning-design-system.min.css">
     <style>
+        * { box-sizing: border-box; }
+        html, body { max-width: 100%; overflow-x: hidden; }
         body { background: #f4f6f9; margin: 0; font-family: 'Salesforce Sans', Arial, sans-serif; }
+        img, video, iframe, audio { max-width: 100%; }
         .gov-banner { background: #1b1b1b; color: #fff; font-size: 0.75rem; padding: 0.5rem 1rem; }
         .gov-banner__inner { max-width: 1200px; margin: 0 auto; }
         .gov-banner__details { background: #2d2d2d; padding: 1rem; margin-top: 0.5rem; border-radius: 4px; }
@@ -18,6 +21,7 @@
         .date-hint { font-size: 0.8rem; color: #706e6b; font-style: italic; line-height: 1.5; padding: 0.25rem 0 0.5rem 0.5rem; border-left: 3px solid #0176d3; margin-bottom: 0.5rem; }
         .page-footer { background: #192c3b; padding: 1.5rem 2rem; color: #fff; margin-top: 2rem; }
         .page-footer a { color: #73b3e7; text-decoration: none; }
+        .site-header__logo { height: 60px; width: auto; max-width: 180px; object-fit: contain; margin-right: 1rem; }
         .slds-accordion__content { padding: 0.75rem 1rem; }
         .form-row { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 0.75rem; }
         .form-row .slds-form-element { flex: 1; min-width: 200px; }
@@ -30,6 +34,26 @@
         .info-tip__content::after { content: ""; position: absolute; left: 0; right: 0; bottom: -0.5rem; height: 0.5rem; }
         .info-tip:hover .info-tip__content, .info-tip:focus .info-tip__content, .info-tip:focus-within .info-tip__content { display: block; }
         .info-tip__listen { display: block; margin-top: 0.5rem; padding: 0; border: 0; background: transparent; color: #73b3e7; font-size: 0.75rem; font-weight: 700; text-decoration: underline; cursor: pointer; }
+
+        @media (max-width: 640px) {
+            .gov-banner { padding: 0.5rem; }
+            .gov-banner .slds-grid { flex-wrap: wrap; row-gap: 0.25rem; }
+            .site-header__inner { padding: 0.75rem 1rem !important; }
+            .site-header__layout { align-items: flex-start; gap: 0.75rem; min-width: 0; }
+            .site-header__logo { width: 96px; height: auto; max-width: 30vw; margin-right: 0; flex: 0 0 auto; }
+            .site-header__text { min-width: 0; flex: 1 1 0; }
+            .site-header__text .slds-page-header__title { white-space: normal; overflow-wrap: anywhere; }
+            .help-callout { padding: 0.875rem; }
+            .help-callout .slds-button_brand { display: block; width: 100%; margin: 0.5rem 0 0; white-space: normal; text-align: center; }
+            .slds-accordion__content { padding: 0.75rem 0.5rem; }
+            .slds-accordion__summary-action { min-width: 0; }
+            .slds-accordion__summary-content { white-space: normal; }
+            .form-row { flex-direction: column; gap: 0.75rem; }
+            .form-row .slds-form-element { flex-basis: auto; min-width: 0; width: 100%; }
+            .slds-modal__container { width: calc(100vw - 1rem); max-width: calc(100vw - 1rem); margin: 0.5rem auto; }
+            .slds-modal__content { overflow-x: hidden; }
+            .info-tip__content { left: auto; right: -0.5rem; width: min(260px, calc(100vw - 2rem)); }
+        }
     </style>
 </head>
 <body>
@@ -58,10 +82,10 @@
 
     <!-- Page Header -->
     <header class="slds-page-header" style="border-radius:0; border:none; background:#fff;">
-        <div style="max-width:1200px; margin:0 auto; padding:0.75rem 1rem;">
-            <div class="slds-grid slds-grid_vertical-align-center">
-                <img src="assets/images/LargeMainLogo2.png" alt="ACF ORR Logo" style="height:60px; margin-right:1rem;">
-                <div>
+        <div class="site-header__inner" style="max-width:1200px; margin:0 auto; padding:0.75rem 1rem;">
+            <div class="slds-grid slds-grid_vertical-align-center site-header__layout">
+                <img class="site-header__logo" src="assets/images/LargeMainLogo2.png" alt="ACF ORR Logo">
+                <div class="site-header__text">
                     <h1 class="slds-page-header__title" style="font-size:1.25rem;">Sponsor Application</h1>
                     <p class="slds-page-header__meta-text" style="margin:0;">Office of Refugee Resettlement</p>
                 </div>
